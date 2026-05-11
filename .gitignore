@@ -1,0 +1,20 @@
+.DS_Store
+*.pyc
+__pycache__/
+.env
+
+# 个人路径相关的临时文件
+/tmp/
+*.cache.json
+
+# 不要把实际照片/视频/成片传上去
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.dng
+*.nef
+*.livp
+*.mp3
